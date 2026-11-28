@@ -79,6 +79,7 @@ def fetch_user_and_repos(user):
     r.raise_for_status()
     user_data = r.json()
     user_id = user_data["node_id"]
+    created_at = datetime.fromisoformat(user_data["created_at"].replace("Z", "+00:00"))
 
     repos = []
     page = 1
@@ -112,7 +113,7 @@ def fetch_user_and_repos(user):
             break
         page += 1
 
-    return user_id, repos
+    return user_id, created_at, repos
 
 
 def fetch_commit_stats(owner, repo, branch, since_iso, author_id):
@@ -248,6 +249,10 @@ def top_languages(counter, limit=3, min_other_pct=2):
     return top
 
 
+def plural(n, word):
+    return f"{n} {word}" if n == 1 else f"{n} {word}s"
+
+
 def render_headline(stats):
     """Lifetime headline with visual hierarchy: commits is the hero (22pt),
     repos and PRs are subordinated (18pt). All baseline-aligned at y=132."""
@@ -317,7 +322,7 @@ def render(stats):
 <text x="22" y="62" fill="#FBA94A" font-size="13" font-weight="600">$</text>
 <text x="38" y="62" fill="#E8ECF1" font-size="13">git digest --all-time</text>
 
-<text x="22" y="98" fill="#4F8FFF" font-size="11" letter-spacing="2" font-weight="700">ALL TIME</text>
+<text x="22" y="98" fill="#4F8FFF" font-size="11" letter-spacing="2" font-weight="700">ALL TIME · SINCE {stats["since"]}</text>
 <line x1="22" y1="106" x2="658" y2="106" stroke="#252A33" stroke-width="1"/>
 {headline}
 
@@ -327,7 +332,7 @@ def render(stats):
 {lang_rows_str}
 
 <text x="22" y="{week_y}" fill="#4F8FFF" font-size="11" letter-spacing="2" font-weight="700">THIS WEEK</text>
-<text x="120" y="{week_y}" fill="#E8ECF1" font-size="12">{stats["weekly_commits"]} commits · {stats["weekly_repos"]} repos · last 7 days</text>
+<text x="120" y="{week_y}" fill="#E8ECF1" font-size="12">{plural(stats["weekly_commits"], "commit")} · {plural(stats["weekly_repos"], "repo")} · last 7 days</text>
 
 <text x="22" y="{peak_y}" fill="#4F8FFF" font-size="11" letter-spacing="2" font-weight="700">PEAK</text>
 <text x="120" y="{peak_y}" fill="#E8ECF1" font-size="12">{stats["peak"]}</text>
@@ -344,7 +349,7 @@ def main():
     since = datetime.now(timezone.utc) - timedelta(days=WINDOW_DAYS)
     since_iso = since.strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    user_id, repos = fetch_user_and_repos(USER)
+    user_id, created_at, repos = fetch_user_and_repos(USER)
 
     lifetime_commits = 0
     lifetime_repos = 0
@@ -405,6 +410,7 @@ def main():
     )
 
     stats = {
+        "since": created_at.strftime("%b %Y").upper(),
         "lifetime_commits": lifetime_commits,
         "lifetime_repos": lifetime_repos,
         "lifetime_prs": lifetime_prs,

@@ -25,7 +25,7 @@ The Scout never predicts. It reads intel (injuries, suspensions, form, rotation 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Hea092024/Hea092024/digest/digest.svg" alt="Weekly git digest" />
   <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hea092024&theme=radical&hide_border=true&background=141321" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hea092024&theme=radical&hide_border=true&background=141321&date_format=M%20j%2C%20Y" alt="GitHub contribution streak" />
   <br/><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hea092024/Hea092024/output/github-contribution-grid-snake-dark.svg" />
