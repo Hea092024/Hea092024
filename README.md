@@ -11,6 +11,11 @@
     <img src="https://img.shields.io/badge/Website-hectoracevedo.net-4F8FFF?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hea092024/Hea092024/scene/scene.svg" width="100%" alt="No Small Scene, live: an animated bedroom drawn entirely in Python. A gamer keeps falling off the tallest rooftop of a city built from my last 14 days of GitHub activity while Mum checks on him. Updates every 30 minutes with Bergen's real weather and time." />
+</p>
+<p align="center"><sub>Every line is drawn by Python, not AI · the rooftops are my last 14 days on GitHub · the window is Bergen right now</sub></p>
+
 <h3 align="center">🚧 Currently building</h3>
 <div align="center">
   <img src="https://betting-ai-pro.vercel.app/BettingAi.png" width="220" alt="BettingAi" />

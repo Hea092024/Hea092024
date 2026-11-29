@@ -1,0 +1,38 @@
+name: Generate Scene
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scene/**", ".github/workflows/scene.yml"]
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.2.2
+      - name: Set up Python
+        uses: actions/setup-python@v5.4.0
+        with:
+          python-version: "3.12"
+      - name: Build the scene
+        run: python scene/build_scene.py dist/scene.svg
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_USER: Hea092024
+      - name: Publish to scene branch
+        run: |
+          cd dist
+          git init -q -b scene
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add scene.svg
+          git commit -q -m "Updated the scene"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" scene
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
