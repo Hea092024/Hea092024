@@ -300,7 +300,10 @@ def panel(L, streak, x=600, y=1090):
         o.append(f'<rect x="{bx + n * bw + 4:.0f}" y="{by - hgt}" width="{bw - 10:.0f}" height="{hgt}" fill="{"#FFE24A" if n == L.miss else "#3FE6FF"}" opacity="0.9"/>')
     d = L.days[L.miss]; dt = datetime.date.fromisoformat(d['date'])
     lab = f"{dt.strftime('%b')} {dt.day} · {d['count']} contribution{'s' if d['count'] != 1 else ''}"
-    o.append(f'<text x="{bx + L.miss * bw + bw / 2:.0f}" y="{by - 164}" text-anchor="middle" font-family="{MONO}" fill="#FFE24A" font-size="52" font-weight="700">{lab}</text>')
+    # Over the tall bar, but kept inside the panel: a bar near either end would push the words past its edge.
+    half = len(lab) * 52 * 0.62 / 2
+    cx = min(max(bx + L.miss * bw + bw / 2, x + 44 + half), x + W - 44 - half)
+    o.append(f'<text x="{cx:.0f}" y="{by - 164}" text-anchor="middle" font-family="{MONO}" fill="#FFE24A" font-size="52" font-weight="700">{lab}</text>')
     return '\n'.join(o)
 
 def game(L):
