@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.youtube.com/@nosmallscene"><img src="https://raw.githubusercontent.com/Hea092024/Hea092024/scene/scene.svg" width="100%" alt="No Small Scene, live: an animated bedroom drawn with code. A boy keeps falling off the tallest rooftop in his game, a city built from my last 14 days on GitHub, while his mum checks on him. The weather outside his window is Bergen's." /></a>
+  <a href="https://www.youtube.com/@nosmallscene"><img src="https://raw.githubusercontent.com/Hea092024/Hea092024/scene/scene.svg" width="100%" alt="No Small Scene, live: a boy streams a game from his bedroom. The city in it is built from my days on GitHub, his mum keeps walking in, and the weather in his window is Bergen's." /></a>
 </p>
 
 <h2 align="center">No Small Scene</h2>
@@ -7,12 +7,12 @@
 
 <p align="center">I’m Hector, a developer in Bergen. I make an animated series about one family.</p>
 
-<p align="center">Those rooftops he keeps falling off? That’s my last two weeks on GitHub. Each building is a day. My busiest day makes for a terrible jump.</p>
+<p align="center">That city he keeps falling off? That’s my GitHub. Each building is a day I committed, and every lit window is a commit.</p>
 
 <details>
 <summary><b>How does the room work?</b></summary>
 <br/>
-<p>I draw the show with code. The little game on his monitor uses my actual contribution history, and the whole scene plays inside a single SVG image.</p>
+<p>I draw the show with code. The game he streams uses my actual contribution history, and the whole scene plays inside a single SVG image.</p>
 <p>The weather outside his window comes from the forecast for Bergen, where I live (weather data from <a href="https://www.met.no/en">MET Norway</a>).</p>
 </details>
 
