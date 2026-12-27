@@ -1,11 +1,13 @@
 <p align="center">
-  <a href="https://www.youtube.com/@nosmallscene"><img src="https://raw.githubusercontent.com/Hea092024/Hea092024/scene/scene.svg" width="100%" alt="No Small Scene, live: a boy streams a game from his bedroom. The city in it is built from my days on GitHub, his mum keeps walking in, and the weather in his window is Bergen's." /></a>
+  <a href="https://www.youtube.com/@nosmallscene"><img src="https://raw.githubusercontent.com/Hea092024/Hea092024/scene/scene.svg" width="100%" alt="No Small Scene, live: a boy streams a game from his bedroom. A portal opens in it, his whole family is swapped for the new cast, and he does not notice. The city in the game is built from my days on GitHub, his mum keeps walking in, and the weather in his window is Bergen's." /></a>
 </p>
 
 <h2 align="center">No Small Scene</h2>
 <p align="center"><b>Small stories. Big overreactions.</b></p>
 
-<p align="center">I’m Hector, a developer in Bergen. I make an animated series about one family.</p>
+<p align="center">I’m Hector, a developer in Bergen. I make an animated series about one family.<br/>They just got new faces. Missed the portal? Reload the page.</p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Hea092024&label=VIEWERS&color=e3131b&style=flat-square" alt="How many times this page has been opened" /></p>
 
 <p align="center">That city he keeps falling off? That’s my GitHub. Each building is a day I committed, and every lit window is a commit.</p>
 
@@ -14,6 +16,7 @@
 <br/>
 <p>I draw the show with code. The game he streams uses my actual contribution history, and the whole scene plays inside a single SVG image.</p>
 <p>The weather outside his window comes from the forecast for Bergen, where I live (weather data from <a href="https://www.met.no/en">MET Norway</a>).</p>
+<p>The photo by his door is the old cast. They had the job until December 2026. His sister moderates the chat, and sometimes the room.</p>
 </details>
 
 ---
