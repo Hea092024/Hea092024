@@ -7,7 +7,7 @@
 
 <p align="center">I’m Hector, a developer in Bergen. I make an animated series about one family.<br/>They just got new faces. Missed the portal? Reload the page.</p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=Hea092024&label=VIEWERS&color=e3131b&style=flat-square" alt="How many times this page has been opened" /></p>
+<p align="center"><img src="https://hea092024-viewers.vercel.app/viewers.svg" height="52" alt="How many times this page has been opened" /></p>
 
 <p align="center">That city he keeps falling off? That’s my GitHub. Each building is a day I committed, and every lit window is a commit.</p>
 
